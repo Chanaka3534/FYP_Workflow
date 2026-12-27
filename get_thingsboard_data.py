@@ -4,7 +4,7 @@ def get_thingsboard_data(username, password, device_id):
    # THINGSBOARD_URL = "https://demo.thingsboard.io"
     THINGSBOARD_URL = "https://thingsboard.cloud" 
     #login_url = f"{THINGSBOARD_URL}/api/auth/login"
-   login_url = f"{THINGSBOARD_URL}/login"
+    login_url = f"{THINGSBOARD_URL}/api/auth/login"
     login_payload = {"username": username, "password": password}
 
     login_resp = requests.post(login_url, json=login_payload)
