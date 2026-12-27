@@ -17,8 +17,8 @@ def send_to_thingsboard_demo(device_token, date, water_depth, spilling_cusec, ca
     # 🇱🇰 Convert to Sri Lankan DATE only (no time)
     sri_lanka_date = datetime.now(ZoneInfo("Asia/Colombo")).strftime("%Y-%m-%d")
 
-    url = f"https://demo.thingsboard.io/api/v1/{device_token}/telemetry"
-
+   # url = f"https://demo.thingsboard.io/api/v1/{device_token}/telemetry"
+     url = f"https://thingsboard.cloud/api/v1/{device_token}/telemetry"  
     C_water_depth = round(float(water_depth * 0.3048), 1)
     C_PredictedWaterLevel = round(float(predicted_water_level) / 1000, 2)
     
